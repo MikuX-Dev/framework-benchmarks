@@ -14,7 +14,7 @@
     "solid-js": "^1.8.0"
   },
   "devDependencies": {
-    "@playwright/test": "^1.40.0",
+    "@playwright/test": "^1.65.1",
     "vite": "^5.2.0",
     "vite-plugin-solid": "^2.10.0"
   },
