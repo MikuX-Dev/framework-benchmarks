@@ -122,7 +122,7 @@
     "globals": "^14.0.0",
     "gzip-size": "^7.0.0",
     "jsdom": "^26.1.0",
-    "lighthouse": "^12.8.2"
+    "lighthouse": "^13.6.0"
   },
   "keywords": [
     "weather",
