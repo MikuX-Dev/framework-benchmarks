@@ -1,6 +1,6 @@
 {
   "name": "framework-benchmarks",
-  "version": "1.0.17",
+  "version": "1.0.19",
   "description": "Cross-framework weather app comparison project",
   "author": "Alicia Sykes",
   "license": "MIT",
@@ -122,7 +122,7 @@
     "globals": "^14.0.0",
     "gzip-size": "^7.0.0",
     "jsdom": "^26.1.0",
-    "lighthouse": "^12.8.2"
+    "lighthouse": "^13.6.0"
   },
   "keywords": [
     "weather",
