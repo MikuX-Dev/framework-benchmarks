@@ -17,7 +17,7 @@
   "devDependencies": {
     "@octanejs/vite-plugin": "0.1.34",
     "@playwright/test": "^1.40.0",
-    "vite": "^8.0.16"
+    "vite": "^8.4.4"
   },
   "keywords": [
     "weather",
