@@ -15,7 +15,7 @@
     "@builder.io/qwik-city": "^1.19.2"
   },
   "devDependencies": {
-    "@playwright/test": "^1.40.0",
+    "@playwright/test": "^1.66.1",
     "vite": "^8.4.4"
   },
   "keywords": [
